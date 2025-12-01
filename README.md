@@ -36,7 +36,7 @@ Le joueur dispose de **5 essais maximum** pour trouver le bon nombre.
 
 1. Clonez ce dépôt :
 ```bash
-git clone https://github.com/votre-username/nombre_cache.git
+git clone https://github.com/cedric-prin/nombre_cache.git
 ```
 
 2. Ouvrez le fichier `nombre_cache.sln` dans Visual Studio
